@@ -557,7 +557,7 @@ const guardObs = new IntersectionObserver(entries => {
     if (entry.isIntersecting) visibleGuards.add(entry.target.id);
     else visibleGuards.delete(entry.target.id);
   });
-  floatCta.classList.toggle('off', visibleGuards.size > 0);
+
 }, { threshold: 0.05 });
 guardObs.observe($('#pesan'));
 guardObs.observe($('#site-footer'));
